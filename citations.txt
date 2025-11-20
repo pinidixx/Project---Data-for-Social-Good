@@ -1,0 +1,5 @@
+1.Starter code provided by Mr.Aiello
+2.Prompter code provided by Mr.Aiello
+3.Data and data sets acquired from Kaggle and converted into google sheet
+4.Chatgpt to help find errors in options choice, helped me correct it by helping me fix the
+unclosed string literal
