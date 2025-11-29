@@ -14,29 +14,25 @@ Use your knowledge of object-oriented programming, one-dimensional (1D) arrays, 
 
 ## User Story 
 
-Include your User Story you analyzed for your project here. Your User Story should have the following format: 
+As an avid music listener, I would want to know the most trending current artists so I can predict song popularity.
 
-> As an [role], <br> 
-> I want to [goal], <br> 
-> so that I can [benefit].
+Question 1: Who's the most listened to artist?
+Question 2: What ranking is the song/artist in?
+Question 3: What is the name of the song?
 
 ## Dataset 
 
-Include a hyperlink to the source of your dataset used for this project. Additionally, provide a short description of each column used from the dataset, and the data type. 
+Dataset: https://www.kaggle.com/datasets/nelgiriyewithana/most-streamed-spotify-songs-2024 
 
-Example: 
-
-Dataset: https://www.kaggle.com/datasets/sansuthi/global-co2-emissions 
-- **Country** (String) - name of the country 
-- **Population** (int) - number of people in the country 
-- **CO2Emissions** (double) - carbon dioxide emission in kilotons 
+-Artist (String) - the name of the artist
+-Title (String) - the name of the song
+-Streams (int) - number of streams in millions
+-Popularity (int) - popularity of song on spotify
 
 ## UML Diagram 
 
-Put an image of your UML Diagram here. Upload the image of your UML Diagram to your repository, then use the Markdown syntax to insert your image here. Make sure your image file name is one work, otherwise it might not properly get displayed on this README. 
-
-![UML Diagram for my project](nameOfImageFileHere.png) 
+![UML Diagram](UML Diagram.png) 
 
 ## Description 
 
-In this project, we used our understanding of methods and 1D arrays to find the most listened to artists in 2024 in order to predict song popularity. We chose a dataset from the website Kaggle that shows the track, album name, artist, the amount of streams, and its spotify popularity. Our project addressed the users goal as they could now find the most popular songs belonging to an artist. 
+In this project, we used our understanding of methods and 1D arrays to find the most listened to artists in 2024 in order to predict song popularity. This project shows a solution to our user story, "As an avid music listener, I would want to know the most trending current artists so I can predict song popularity." This project features a data runner as well as the user story which contains all the methods. Our UML diagram showcases all the methods as well as the instance variables for each class. We used scanner methods to use user input and then print out the information that the user needed. In the tester class, we showed how the toString method was implemented. Default values were set using the no argument constructor as well as the parameterized constructor. We chose the dataset from the website Kaggle that shows the track, album name, artist, the amount of streams, and its spotify popularity. Overall, our project addressed the users goal as they could now find the most popular songs belonging to an artist. 
